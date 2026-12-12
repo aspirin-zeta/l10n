@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "提供汉化的模组列表及版本号参见README",
+    "description": "aspirin 的汉化补丁：模组列表见 README",
     "pack_format": 34,
     "supported_formats": [15, 200],
     "min_format": 15,
