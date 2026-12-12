@@ -1,2 +1,5 @@
+[1.0.2]
+- Changed meadow:stove_tiles from "砖石炉" to "砖石联炉" to better capture its multiblock feature
+
 [1.0.0]
 - Added support of Meadow and Autumnity
