@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "提供汉化的模组列表及版本号参见README",
+    "pack_format": 34,
+    "supported_formats": [15, 200],
+    "min_format": 15,
+    "max_format": 200
+  }
+}
