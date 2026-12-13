@@ -1,3 +1,6 @@
+[1.0.3]
+- Logo typo fix
+
 [1.0.2]
 - Changed meadow:stove_tiles from "砖石炉" to "砖石联炉" to better capture its multiblock feature
 
