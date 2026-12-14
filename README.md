@@ -23,4 +23,5 @@
 
 ## 支持的模组及参照版本
 - Autumnity 6.1.0
-- Meadow 1.4.11
+- Meadow 1.4.12
+- Furniture 1.1.11

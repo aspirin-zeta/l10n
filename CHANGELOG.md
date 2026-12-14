@@ -1,3 +1,6 @@
+[1.1.0]
+- Added support of Furniture, based upon the groundwork laid by AnnaPaulowna and Laozhu_MC.
+
 [1.0.4]
 - Changed meadow:window, window_pane to "窗", "窗板" to avoid confusion
 
