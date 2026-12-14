@@ -4,7 +4,7 @@ FILES="assets/ CHANGELOG.md LICENSE.md pack.mcmeta pack.png README.md"
 
 NAME="l10n-zh_cn-aspirin"
 
-VERSION="1.0.3"
+VERSION="1.0.4"
 
 OUTPUT="release/${NAME}-${VERSION}.zip"
 

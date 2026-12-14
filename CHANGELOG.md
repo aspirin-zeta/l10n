@@ -1,3 +1,6 @@
+[1.0.4]
+- Changed meadow:window, window_pane to "窗", "窗板" to avoid confusion
+
 [1.0.3]
 - Logo typo fix
 
