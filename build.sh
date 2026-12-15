@@ -10,6 +10,6 @@ OUTPUT="release/${NAME}-${VERSION}.zip"
 
 rm -f release/*
 
-zip -r $OUTPUT $FILES
+zip -r -q $OUTPUT $FILES
 
 echo "Successfully packaged: ${OUTPUT}"

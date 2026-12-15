@@ -22,6 +22,10 @@
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans)
 
 ## 支持的模组及参照版本
+- [Let's Do] Meadow 1.4.12
+- [Let's Do] Furniture 1.1.11
+- [Let's Do] HerbalBrews 1.1.4
 - Autumnity 6.1.0
-- Meadow 1.4.12
-- Furniture 1.1.11
+- Macaw's Doors 1.1.5
+- Macaw's Lights and Lamps 1.1.5
+- Macaw's Trapdoors 1.1.5
