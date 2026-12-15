@@ -1,3 +1,6 @@
+[1.1.1]
+Added support of HerbalBrews, Macaw's Lights and Lamps, Macaw's Doors, Macaw's Trapdoors
+
 [1.1.0]
 - Added support of Furniture, based upon the groundwork laid by AnnaPaulowna and Laozhu_MC.
 
