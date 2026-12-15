@@ -1,3 +1,6 @@
+[1.1.2]
+- Fix: Fail to override on Macaw's mods, because it uses block-key but l10n uses item-key
+
 [1.1.1]
 Added support of HerbalBrews, Macaw's Lights and Lamps, Macaw's Doors, Macaw's Trapdoors
 
