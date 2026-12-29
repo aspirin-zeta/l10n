@@ -1,3 +1,7 @@
+[1.1.3]
+Added:
+- Support of windchimes
+
 [1.1.2]
 - Fix: Fail to override on Macaw's mods, because it uses block-key but l10n uses item-key
 
