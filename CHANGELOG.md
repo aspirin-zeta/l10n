@@ -1,6 +1,12 @@
+[1.1.4]
+
+**Added**
+- Support of Vinery
+
 [1.1.3]
-Added:
-- Support of windchimes
+
+**Added**
+- Support of Wind Chimes
 
 [1.1.2]
 - Fix: Fail to override on Macaw's mods, because it uses block-key but l10n uses item-key
